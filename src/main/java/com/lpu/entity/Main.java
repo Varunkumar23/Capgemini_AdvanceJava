@@ -28,7 +28,7 @@ public class Main {
 
             transaction.commit();
 
-            System.out.println("User with address inserted successfully!");
+            System.out.println("User with address inserted successful!");
 
         } catch (Exception e) {
             System.out.println(e.getMessage());
